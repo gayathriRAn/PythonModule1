@@ -34,7 +34,9 @@ d: 9
 ```
 
 ## Result
+```
 False is equal to 0
 True is equal to 1
 when condition becomes true , it returns True
 when condition becomes false, it returns False
+```
