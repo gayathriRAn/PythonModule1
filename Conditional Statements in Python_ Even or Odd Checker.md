@@ -11,19 +11,21 @@ To write a Python program to check whether the given number is **even** or **odd
    - Else, print `"ODD"`.
 4. End the program.
 # 🧾 Program
-a=int(input("enter a number:"))
+```a=int(input("enter a number:"))
 if a%2==0:
    print("EVEN")
 else:
    print("ODD")   
-
+```
 ## Output
-enter a number: 20
+```enter a number: 20
 EVEN
 enter a number: 3
 ODD
+```
 ## Result 
-when a number divisible by 2 whose remainder is zero - it is even
+```when a number divisible by 2 whose remainder is zero - it is even
 when a number divisible by 2 whose remainder is one - it is odd
+```
 
 
