@@ -24,7 +24,8 @@ enter a number: 3
 ODD
 ```
 ## Result 
-```when a number divisible by 2 whose remainder is zero - it is even
+```
+when a number divisible by 2 whose remainder is zero - it is even
 when a number divisible by 2 whose remainder is one - it is odd
 ```
 
